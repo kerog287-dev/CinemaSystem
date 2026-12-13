@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="CinemaSystem.jnlp">
+  <information>
+    <title>CinemaSystem</title>
+    <vendor>? ? ? ?</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="CinemaSystem.jar" size="6230" download="eager" />
+    <jar href="lib\mysql-connector-j-26.10.0.jar" size="2618793" download="eager" />
+  </resources>
+  <applet-desc  width="800" height="600" main-class="com.javafx.main.NoJavaFXFallback"  name="CinemaSystem" >
+    <param name="requiredFXVersion" value="8.0+"/>
+  </applet-desc>
+  <jfx:javafx-desc  width="800" height="600" main-class="cinemasystem.CinemaSystem"  name="CinemaSystem" />
+  <update check="always"/>
+</jnlp>
